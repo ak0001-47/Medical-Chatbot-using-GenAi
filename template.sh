@@ -14,4 +14,4 @@ touch app.py
 touch research/trials.ipynb
 touch requirements.txt
 
-echo "Directories and files created successfully!"
+echo "Directories and files created successfully!" 
